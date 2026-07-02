@@ -1,5 +1,11 @@
 # 🎓 Student Performance Analyzer
 
+
+## 🌐 Live Demo
+
+🔗 https://garimabajpai25-student-performance-analyzer-app-k5wrmb.streamlit.app/
+
+
 ## 📌 Project Overview
 Student Performance Analyzer is a Machine Learning project developed using Python. It analyzes student performance data, performs data cleaning and visualization, and predicts students' math scores using machine learning models.
 
